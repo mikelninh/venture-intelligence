@@ -1,70 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-11-29T16:24:43+00:00",
-  "status": "ok",
+  "generated_at": "2026-11-30T20:25:21+00:00",
+  "status": "partial",
   "first_run": false,
-  "feed_count": 2,
-  "change_count": 9,
-  "items": [
-    {
-      "id": "0863eff8cb9fd60dff20",
-      "fingerprint": "e64f6d82635d714f77f0",
-      "source": "EU-Startups",
-      "title": "Dutch startup SPCTR raises €2.8 million to bring real-time tumour margin assessment to cancer surgery",
-      "url": "https://www.eu-startups.com/2026/11/dutch-startup-spctr-raises-e2-8-million-to-bring-real-time-tumour-margin-assessment-to-cancer-surgery/",
-      "summary": "SPCTR, a Dutch MedTech startup developing AI-driven optical technology that enables surgeons to assess the margins of removed tissue during cancer surgery, has secured €2.8 million in funding. The funding comes from the VGZ Voorop in Zorg fund, Future Tech Ventures, the Investment and Development Agency for the Northern Netherlands (NV NOM), a group of […] The post Dutch startup SPCTR raises €2.8 ",
-      "published_at": "2026-11-27T08:31:52+00:00",
-      "topics": [
-        "AI & Agents",
-        "Life Sciences",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 8,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "6ce6f1d74f4f3638c118",
-      "fingerprint": "eacacf4b6212b3cee08c",
-      "source": "EU-Startups",
-      "title": "Lisbon’s Lampsy Health raises €1.1 million for its AI bedside lamp that detects epileptic seizures during sleep",
-      "url": "https://www.eu-startups.com/2026/11/lisbons-lampsy-health-raises-e1-1-million-for-its-ai-powered-bedside-lamp-that-detects-epileptic-seizures-during-sleep/",
-      "summary": "Lampsy Health, a Lisbon-based HealthTech startup that has built a bedside lamp to monitor epileptic seizures during sleep, has raised €1.1 million. The round was led by Fundação Ageas and Portugal Ventures, with participation from Angels Way, Phira Ventures and strategic business angels with experience in medicine, logistics, marketing and consumer experience, including Edward Tomordy, […] The pos",
-      "published_at": "2026-11-27T07:24:37+00:00",
-      "topics": [
-        "AI & Agents",
-        "Life Sciences",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 8,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "11b9fc268650f470466f",
-      "fingerprint": "30f73fa7c0fe109056b2",
-      "source": "EU-Startups",
-      "title": "Zurich-based nextesy raises €9.48 million to put business administration on autopilot with AI agents",
-      "url": "https://www.eu-startups.com/2026/11/zurich-based-nextesy-raises-e9-48-million-to-put-business-administration-on-autopilot-with-ai-agents/",
-      "summary": "nextesy, a Zurich-based AI startup automating business administration, has closed a €9.48 million ($10.4 million) Seed round to accelerate growth in Switzerland, advance the development of its AI agents, and expand internationally over the course of next year. The round was led by Swisscom Ventures, with participation from HIAG Beteiligung Holding AG, Fifth Quarter Ventures, […] The post Zurich-ba",
-      "published_at": "2026-11-27T12:37:07+00:00",
-      "topics": [
-        "AI & Agents",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 6,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    }
+  "feed_count": 1,
+  "change_count": 0,
+  "items": [],
+  "warnings": [
+    "EU-Startups: fetch failed"
   ],
-  "warnings": [],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
+  "next_best_action": "No new relevant articles. Nothing urgent to do.",
   "autonomous_external_actions": false
 }
