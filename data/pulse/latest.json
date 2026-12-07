@@ -1,15 +1,34 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-06T16:29:42+00:00",
+  "generated_at": "2026-12-07T20:54:50+00:00",
   "status": "partial",
   "first_run": false,
   "feed_count": 1,
-  "change_count": 0,
-  "items": [],
+  "change_count": 1,
+  "items": [
+    {
+      "id": "6233b820299daad89df4",
+      "fingerprint": "4b7d72ff9970d59e524a",
+      "source": "HTGF News",
+      "title": "The Missing Half of Medicine",
+      "url": "https://www.htgf.de/en/the-missing-half-of-medicine/",
+      "summary": "The Missing Half of Medicine: HTGF builds a Women’s Health investment focus",
+      "published_at": "2026-12-07T15:18:46+00:00",
+      "topics": [
+        "Life Sciences",
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 12,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    }
+  ],
   "warnings": [
     "EU-Startups: fetch failed"
   ],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "No new relevant articles. Nothing urgent to do.",
+  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
   "autonomous_external_actions": false
 }
