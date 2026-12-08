@@ -1,17 +1,17 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-07T20:54:50+00:00",
+  "generated_at": "2026-12-08T19:39:28+00:00",
   "status": "partial",
   "first_run": false,
   "feed_count": 1,
   "change_count": 1,
   "items": [
     {
-      "id": "6233b820299daad89df4",
-      "fingerprint": "4b7d72ff9970d59e524a",
+      "id": "8ab1d20e2c828c43f4b9",
+      "fingerprint": "5fc375b8869b6d664192",
       "source": "HTGF News",
-      "title": "The Missing Half of Medicine",
-      "url": "https://www.htgf.de/en/the-missing-half-of-medicine/",
+      "title": "Women’s Health: The Missing Half of Medicine",
+      "url": "https://www.htgf.de/en/womens-health-the-missing-half-of-medicine/",
       "summary": "The Missing Half of Medicine: HTGF builds a Women’s Health investment focus",
       "published_at": "2026-12-07T15:18:46+00:00",
       "topics": [
