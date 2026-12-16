@@ -1,15 +1,33 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-15T03:54:36+00:00",
+  "generated_at": "2026-12-16T03:01:36+00:00",
   "status": "partial",
   "first_run": false,
   "feed_count": 1,
-  "change_count": 0,
-  "items": [],
+  "change_count": 1,
+  "items": [
+    {
+      "id": "941caca08f532173a4cb",
+      "fingerprint": "d2464e37b645217cfa0e",
+      "source": "HTGF News",
+      "title": "IonKraft secures €9 million Series A",
+      "url": "https://www.htgf.de/en/ionkraft-secures-e9-million-series-a/",
+      "summary": "IonKraft secures €9 million Series A financing to scale production for circular packaging Early-stage deep-tech investor Planet A leads the round; Beiersdorf and Henkel Ventures join as new investors alongside M Ventures, TVF and HTGF. Deep-tech startup IonKraft has raised €9 million in a Series A financing round led by early-stage deep-tech investor Planet A. […]",
+      "published_at": "2026-12-15T08:09:37+00:00",
+      "topics": [
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 10,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    }
+  ],
   "warnings": [
     "EU-Startups: fetch failed"
   ],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "No new relevant articles. Nothing urgent to do.",
+  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
   "autonomous_external_actions": false
 }
