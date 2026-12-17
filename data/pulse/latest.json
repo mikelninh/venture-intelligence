@@ -1,34 +1,15 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-16T18:10:06+00:00",
+  "generated_at": "2026-12-17T14:30:00+00:00",
   "status": "partial",
   "first_run": false,
   "feed_count": 1,
-  "change_count": 1,
-  "items": [
-    {
-      "id": "d2dba96fdea3a6613655",
-      "fingerprint": "62099581ee586126b12e",
-      "source": "HTGF News",
-      "title": "QphoX Announces €25 Million Series A",
-      "url": "https://www.htgf.de/en/qphox-announces-e25-million-series-a/",
-      "summary": "QphoX Announces €25 Million Series A to Connect and Scale Quantum Computers Netherlands-based company commercializing interconnects essential for leveraging the power of distributed quantum systems QphoX, the quantum interconnect company, today announced that it has raised €25 million (USD $29 million) in a Series A funding round co-led by Wind Capital and Santander Climate Fund […]",
-      "published_at": "2026-12-16T13:00:00+00:00",
-      "topics": [
-        "Climate & Energy",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 12,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    }
-  ],
+  "change_count": 0,
+  "items": [],
   "warnings": [
     "EU-Startups: fetch failed"
   ],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
+  "next_best_action": "No new relevant articles. Nothing urgent to do.",
   "autonomous_external_actions": false
 }
