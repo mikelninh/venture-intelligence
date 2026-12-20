@@ -1,69 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-19T13:26:46+00:00",
+  "generated_at": "2026-12-20T13:36:25+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
-  "change_count": 10,
-  "items": [
-    {
-      "id": "09412e71ecc27fb648fe",
-      "fingerprint": "86255a3b7f245696b739",
-      "source": "EU-Startups",
-      "title": "Munich-based enmacc secures €75 million to accelerate the digitalisation of Europe’s energy trading markets",
-      "url": "https://www.eu-startups.com/2026/12/munich-based-enmacc-secures-e75-million-to-accelerate-the-digitalisation-of-europes-energy-trading-markets/",
-      "summary": "enmacc, a German digital marketplace for OTC trading of energy commodities, announced a €75 million Series C growth equity investment in order to expand across Europe, scale its multi-commodity offering, and continue the development of its new agentic trading capabilities. The investment was led by the investment firm Sixth Street. Illuminate Financial is reinvesting, while the […] The post Munich",
-      "published_at": "2026-12-18T09:42:17+00:00",
-      "topics": [
-        "AI & Agents",
-        "Climate & Energy",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 8,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "368c475a3a1697f7e3d9",
-      "fingerprint": "6df592d7c630d4c4ce94",
-      "source": "EU-Startups",
-      "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
-      "url": "https://www.eu-startups.com/2026/12/with-over-1000-corporate-customers-simpleclub-secures-e10-million-to-accelerate-us-expansion/",
-      "summary": "simpleclub, a German AI-powered platform for professional development, has received an additional €10 million in growth capital from Mayfair Equity Partners in order to accelerate AI product development and international expansion – particularly in the USA. This investment makes the London-based mid-market investor simpleclub’s majority shareholder. “We want every company to have the skilled profe",
-      "published_at": "2026-12-18T15:45:19+00:00",
-      "topics": [
-        "AI & Agents",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 6,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "e81a7e8f099b210a52ba",
-      "fingerprint": "d91fb168701ea4592b50",
-      "source": "EU-Startups",
-      "title": "Breaking Europe’s dependence on US cybertech: Sablefell secures €6.5 million for sovereign AI defences",
-      "url": "https://www.eu-startups.com/2026/12/breaking-europes-dependence-on-us-cyber-technology-sablefell-secures-e6-5-million-for-sovereign-ai-defences/",
-      "summary": "Sablefell, a British cybersecurity company developing AI defences for critical infrastructure operators, large enterprises and government bodies, has raised €6.5 million ($7 million) in pre-Seed funding to build a UK-developed defensive capability for organisations facing a faster-moving cyber threat landscape. The round was led by Balderton, with participation from Revent, Seedcamp and Entreprene",
-      "published_at": "2026-12-18T09:16:13+00:00",
-      "topics": [
-        "AI & Agents",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 6,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    }
-  ],
+  "change_count": 0,
+  "items": [],
   "warnings": [],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
+  "next_best_action": "No new relevant articles. Nothing urgent to do.",
   "autonomous_external_actions": false
 }
