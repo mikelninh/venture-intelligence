@@ -1,13 +1,66 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-20T13:36:25+00:00",
+  "generated_at": "2026-12-21T16:59:47+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
-  "change_count": 0,
-  "items": [],
+  "change_count": 6,
+  "items": [
+    {
+      "id": "499edb873a084fa62577",
+      "fingerprint": "91ec4d5882514c5dcc01",
+      "source": "EU-Startups",
+      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
+      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs ra",
+      "published_at": "2026-12-21T10:27:15+00:00",
+      "topics": [
+        "AI & Agents",
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 6,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    },
+    {
+      "id": "2d899fa1a1398d885e9e",
+      "fingerprint": "6db1a2e4125fc05809b5",
+      "source": "EU-Startups",
+      "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
+      "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
+      "summary": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban Mobility today announced that up to €16 million will be available over the next two years for early-stage mobility startups across the UK and Europe, with London-based Sustainable Ventures supporting access to the capital. This comes after a November 2026 Investment […] The post As European mobility",
+      "published_at": "2026-12-21T15:27:35+00:00",
+      "topics": [
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 4,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    },
+    {
+      "id": "251f473977c25fa0debb",
+      "fingerprint": "d293859915639ea9663a",
+      "source": "EU-Startups",
+      "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+      "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
+      "summary": "TekSiC, a Linköping-based developer of silicon carbide (SiC) crystal growth systems and semi-insulating SiC wafers, has raised around €978.14k (SEK 11 million) in a follow-on investment. The round adds to a €1.42 million (SEK 16 million) first round led by Turbine Capital, bringing the total raised in 2026 to €2.40 million (SEK 27 million). The […] The post Sweden’s TekSiC raises €978.14k to build",
+      "published_at": "2026-12-21T07:30:57+00:00",
+      "topics": [
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 4,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    }
+  ],
   "warnings": [],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "No new relevant articles. Nothing urgent to do.",
+  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
   "autonomous_external_actions": false
 }

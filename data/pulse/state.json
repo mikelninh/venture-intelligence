@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized": true,
-  "updated_at": "2026-12-20T13:36:25+00:00",
+  "updated_at": "2026-12-21T16:59:47+00:00",
   "seen": {
     "180b4fa8b8872d118ff8": {
       "fingerprint": "e389545a03e452069d09",
@@ -607,7 +607,7 @@
       "fingerprint": "0f53bbb8fa8d737a3403",
       "source": "HTGF News",
       "title": "Between Lab and Factory Floor: Where Are the Opportunities in Robotics?",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "a9ce75d53ef747aad0dd": {
       "fingerprint": "9d6b6d4697f2c9b103a6",
@@ -877,7 +877,7 @@
       "fingerprint": "0db896126bcc2b66fe24",
       "source": "HTGF News",
       "title": "Biograil raises €20 Million financing round",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "b0ac5e4bf68c213deb8b": {
       "fingerprint": "494a211ec91312bfe958",
@@ -1051,19 +1051,19 @@
       "fingerprint": "4f2e9d5298c47075cb48",
       "source": "HTGF News",
       "title": "Marble Imaging raises additional €6 million led by Cherry Ventures",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "28282858e7737234fe03": {
       "fingerprint": "e70f59325cb2422abc76",
       "source": "HTGF News",
       "title": "SRTD Biotech raises a €31.5 million seed round",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "efa7e36b431fd76149e2": {
       "fingerprint": "f3e21c33340abe52abd4",
       "source": "HTGF News",
       "title": "Where venture capital can fix Europe’s grid: HTGF and Vireo publish The European Grid Deep Dive",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "8f9eb45db94a38ec64f8": {
       "fingerprint": "9145a93f039a0acdf559",
@@ -1183,13 +1183,13 @@
       "fingerprint": "954cece1e8be42155e0d",
       "source": "HTGF News",
       "title": "Exit for Berlin AI startup traide AI",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "8ebef188b53f8024f7e0": {
       "fingerprint": "2aa085b5ada9d551922f",
       "source": "HTGF News",
       "title": "Dcubed raises oversubscribed €27.2 million round",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "10ed0d045e594adf4624": {
       "fingerprint": "962c2f040952242560ee",
@@ -1405,43 +1405,43 @@
       "fingerprint": "5fc375b8869b6d664192",
       "source": "HTGF News",
       "title": "Women’s Health: The Missing Half of Medicine",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "941caca08f532173a4cb": {
       "fingerprint": "d2464e37b645217cfa0e",
       "source": "HTGF News",
       "title": "IonKraft secures €9 million Series A",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "d2dba96fdea3a6613655": {
       "fingerprint": "62099581ee586126b12e",
       "source": "HTGF News",
       "title": "QphoX Announces €25 Million Series A",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "5b1eaa70734bd1c7e526": {
       "fingerprint": "9dfce45c83d2a6fb04bd",
       "source": "EU-Startups",
       "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 14 – Dec. 18)",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "368c475a3a1697f7e3d9": {
       "fingerprint": "6df592d7c630d4c4ce94",
       "source": "EU-Startups",
       "title": "With over 1,000 corporate customers, simpleclub secures €10 million to accelerate US expansion",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "6c8d4d7f23c01558f5b7": {
       "fingerprint": "2d5b59d32032858025ee",
       "source": "EU-Startups",
       "title": "Munich-based DefenceTech startup ATS to be acquired by Australia’s EOS in €50 million deal",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "7aad9f32e1f2579daeb7": {
       "fingerprint": "8a151607c719e079c055",
       "source": "EU-Startups",
       "title": "OPINION: Europe’s industrial expertise could give it an edge in physical AI",
-      "observed_at": "2026-12-20T13:36:25+00:00"
+      "observed_at": "2026-12-21T16:59:47+00:00"
     },
     "162c33ab1a78385bea87": {
       "fingerprint": "6e5d142147c1f4b55307",
@@ -1478,17 +1478,53 @@
       "source": "EU-Startups",
       "title": "OPINION: AI has not changed where digital economies begin",
       "observed_at": "2026-12-20T13:36:25+00:00"
+    },
+    "2d899fa1a1398d885e9e": {
+      "fingerprint": "6db1a2e4125fc05809b5",
+      "source": "EU-Startups",
+      "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
+      "observed_at": "2026-12-21T16:59:47+00:00"
+    },
+    "a655a290fb9cb31f79d1": {
+      "fingerprint": "83bac3912c0d234628ea",
+      "source": "EU-Startups",
+      "title": "UK Gov taps DefenceTech startup Valarian to unlock secure military data-sharing with Ukraine",
+      "observed_at": "2026-12-21T16:59:47+00:00"
+    },
+    "499edb873a084fa62577": {
+      "fingerprint": "91ec4d5882514c5dcc01",
+      "source": "EU-Startups",
+      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
+      "observed_at": "2026-12-21T16:59:47+00:00"
+    },
+    "07eb8e0ee9370961b782": {
+      "fingerprint": "e3748190754a997c825e",
+      "source": "EU-Startups",
+      "title": "OPINION: Token maxxing is the new vanity metric in AI",
+      "observed_at": "2026-12-21T16:59:47+00:00"
+    },
+    "251f473977c25fa0debb": {
+      "fingerprint": "d293859915639ea9663a",
+      "source": "EU-Startups",
+      "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
+      "observed_at": "2026-12-21T16:59:47+00:00"
+    },
+    "91cf670bf9a278ca1c08": {
+      "fingerprint": "7a2fb5754c341c926c90",
+      "source": "EU-Startups",
+      "title": "Rotterdam-based legal AI startup Zeno acquired by Wolters Kluwer for up to €30 million",
+      "observed_at": "2026-12-21T16:59:47+00:00"
     }
   },
   "sources": {
     "HTGF News": {
-      "fetched_at": "2026-12-20T13:36:25+00:00",
+      "fetched_at": "2026-12-21T16:59:47+00:00",
       "feed_url": "https://www.htgf.de/en/feed/",
       "count": 10,
       "status": "ok"
     },
     "EU-Startups": {
-      "fetched_at": "2026-12-20T13:36:25+00:00",
+      "fetched_at": "2026-12-21T16:59:47+00:00",
       "feed_url": "https://www.eu-startups.com/feed/",
       "count": 10,
       "status": "ok"
