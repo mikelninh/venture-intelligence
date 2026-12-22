@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-21T16:59:47+00:00",
+  "generated_at": "2026-12-22T15:09:33+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
   "change_count": 6,
   "items": [
     {
-      "id": "499edb873a084fa62577",
-      "fingerprint": "91ec4d5882514c5dcc01",
+      "id": "053e7a748df1e6b3b3f6",
+      "fingerprint": "f597d7d7f2358ff1c574",
       "source": "EU-Startups",
-      "title": "Dutch AI startup Desert Ant Labs raises €21 million to turn your cellphone into a data centre",
-      "url": "https://www.eu-startups.com/2026/12/dutch-ai-startup-desert-ant-labs-raises-e21-million-to-turn-your-cellphone-a-data-centre/",
-      "summary": "Desert Ant Labs, the Dutch AI lab building an intelligence layer for personal devices, has raised €21 million in Seed funding in order to fund new model research, support for more chips and a larger team. The investment was co-led by Plural and Relentless. Additional investors included Speedinvest, NP-Hard Ventures, TQ Ventures, and Point Nine. Paul […] The post Dutch AI startup Desert Ant Labs ra",
-      "published_at": "2026-12-21T10:27:15+00:00",
+      "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
+      "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
+      "summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications. The round was led by Union Square Ventures (USV), Accel and […] The post Lord of the Rings-inspired Earendil raises €23 milli",
+      "published_at": "2026-12-22T10:29:33+00:00",
       "topics": [
         "AI & Agents",
         "Early-stage funding"
@@ -25,35 +25,37 @@
       "change_type": "new_article"
     },
     {
-      "id": "2d899fa1a1398d885e9e",
-      "fingerprint": "6db1a2e4125fc05809b5",
+      "id": "8d0189c3a59e2d197878",
+      "fingerprint": "188f7b25422cdf14106f",
       "source": "EU-Startups",
-      "title": "As European mobility VC funding hits a seven-year low, EIT Urban Mobility outlines €16 million funding opportunity",
-      "url": "https://www.eu-startups.com/2026/12/as-european-mobility-vc-funding-hits-a-seven-year-low-eit-urban-mobility-outlines-e16-million-funding-opportunity/",
-      "summary": "With European mobility startups experiencing a 27% year-on-year decline in VC investment, EIT Urban Mobility today announced that up to €16 million will be available over the next two years for early-stage mobility startups across the UK and Europe, with London-based Sustainable Ventures supporting access to the capital. This comes after a November 2026 Investment […] The post As European mobility",
-      "published_at": "2026-12-21T15:27:35+00:00",
+      "title": "OPINION: Europe’s best ideas reach consensus already wounded",
+      "url": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/",
+      "summary": "A founder recently described his company as building “quantum AI thought-to-text.” His goal: give a voice to people who cannot speak. Some heard three buzzwords and stopped listening. One experienced founder kept listening. A few months later, he showed thought-to-text working on recorded brain data. Skepticism is now giving way to co-investment. The next challenge? […] The post OPINION: Europe’s ",
+      "published_at": "2026-12-22T10:00:22+00:00",
       "topics": [
+        "AI & Agents",
         "Early-stage funding"
       ],
       "event": "funding",
-      "priority": 4,
+      "priority": 6,
       "next_action": "Check the primary funding announcement: amount, investors and stage.",
       "claim_status": "reported_by_source",
       "change_type": "new_article"
     },
     {
-      "id": "251f473977c25fa0debb",
-      "fingerprint": "d293859915639ea9663a",
+      "id": "2e495cbfd9516107d969",
+      "fingerprint": "e8100555768fdc153483",
       "source": "EU-Startups",
-      "title": "Sweden’s TekSiC raises €978.14k to build a European supply of semi-insulating SiC wafers",
-      "url": "https://www.eu-startups.com/2026/12/swedens-teksic-raises-e978-14k-to-build-a-european-supply-of-semi-insulating-sic-wafers/",
-      "summary": "TekSiC, a Linköping-based developer of silicon carbide (SiC) crystal growth systems and semi-insulating SiC wafers, has raised around €978.14k (SEK 11 million) in a follow-on investment. The round adds to a €1.42 million (SEK 16 million) first round led by Turbine Capital, bringing the total raised in 2026 to €2.40 million (SEK 27 million). The […] The post Sweden’s TekSiC raises €978.14k to build",
-      "published_at": "2026-12-21T07:30:57+00:00",
+      "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
+      "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
+      "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […] The post Quantum Systems rais",
+      "published_at": "2026-12-22T08:51:12+00:00",
       "topics": [
+        "AI & Agents",
         "Early-stage funding"
       ],
       "event": "funding",
-      "priority": 4,
+      "priority": 6,
       "next_action": "Check the primary funding announcement: amount, investors and stage.",
       "claim_status": "reported_by_source",
       "change_type": "new_article"
