@@ -1,19 +1,38 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-22T15:09:33+00:00",
+  "generated_at": "2026-12-23T15:00:26+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
-  "change_count": 6,
+  "change_count": 7,
   "items": [
     {
-      "id": "053e7a748df1e6b3b3f6",
-      "fingerprint": "f597d7d7f2358ff1c574",
+      "id": "f69302cc9bb029aa0eac",
+      "fingerprint": "51683c6fd788445d3784",
       "source": "EU-Startups",
-      "title": "Lord of the Rings-inspired Earendil raises €23 million for open-source AI agents",
-      "url": "https://www.eu-startups.com/2026/12/lord-of-the-rings-inspired-earendil-raises-e23-million-for-open-source-ai-agents/",
-      "summary": "Earendil, an Austrian startup building a Pi open-source software that enables AI agents to carry out complex tasks, has raised €23 million ($25 million) in Seed funding as well as launched Pi Roam; their open source OS for building, running and sharing agentic applications. The round was led by Union Square Ventures (USV), Accel and […] The post Lord of the Rings-inspired Earendil raises €23 milli",
-      "published_at": "2026-12-22T10:29:33+00:00",
+      "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
+      "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
+      "summary": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, [",
+      "published_at": "2026-12-23T11:18:16+00:00",
+      "topics": [
+        "AI & Agents",
+        "Life Sciences",
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 8,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    },
+    {
+      "id": "5422f8f715d47141dd22",
+      "fingerprint": "9c98c8d9cac4fcc8ca45",
+      "source": "EU-Startups",
+      "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
+      "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
+      "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge […] The post AI startup Petrichor raises €2.6 million in recor",
+      "published_at": "2026-12-22T15:39:21+00:00",
       "topics": [
         "AI & Agents",
         "Early-stage funding"
@@ -25,37 +44,18 @@
       "change_type": "new_article"
     },
     {
-      "id": "8d0189c3a59e2d197878",
-      "fingerprint": "188f7b25422cdf14106f",
+      "id": "56e2ee3119742f9cdeb0",
+      "fingerprint": "0d70ead14de8bdedffda",
       "source": "EU-Startups",
-      "title": "OPINION: Europe’s best ideas reach consensus already wounded",
-      "url": "https://www.eu-startups.com/2026/12/opinion-europes-best-ideas-reach-consensus-already-wounded/",
-      "summary": "A founder recently described his company as building “quantum AI thought-to-text.” His goal: give a voice to people who cannot speak. Some heard three buzzwords and stopped listening. One experienced founder kept listening. A few months later, he showed thought-to-text working on recorded brain data. Skepticism is now giving way to co-investment. The next challenge? […] The post OPINION: Europe’s ",
-      "published_at": "2026-12-22T10:00:22+00:00",
+      "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
+      "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
+      "summary": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its industrial investment arm, Avançsa. The operation follows the company’s €19.6 million Series A first close in October 2026, […",
+      "published_at": "2026-12-23T13:48:05+00:00",
       "topics": [
-        "AI & Agents",
         "Early-stage funding"
       ],
       "event": "funding",
-      "priority": 6,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "2e495cbfd9516107d969",
-      "fingerprint": "e8100555768fdc153483",
-      "source": "EU-Startups",
-      "title": "Quantum Systems raises additional Series D capital with €10 billion valuation to become Germany’s fourth ‘decacorn’",
-      "url": "https://www.eu-startups.com/2026/12/quantum-systems-raises-additional-series-d-capital-with-e10-billion-valuation-to-become-germanys-fourth-decacorn/",
-      "summary": "German DefenceTech unicorn Quantum Systems today announced the signing of the first closing of its Series D extension with additional capital to accelerate growth and development for their AI for unmanned systems – reaching a valuation of €10.2 billion ($11 billion). British venture capital firm Hedosophia is reportedly leading the Series D extension. According to […] The post Quantum Systems rais",
-      "published_at": "2026-12-22T08:51:12+00:00",
-      "topics": [
-        "AI & Agents",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 6,
+      "priority": 4,
       "next_action": "Check the primary funding announcement: amount, investors and stage.",
       "claim_status": "reported_by_source",
       "change_type": "new_article"
