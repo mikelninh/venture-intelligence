@@ -1,68 +1,13 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-23T15:00:26+00:00",
+  "generated_at": "2026-12-24T14:58:16+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
-  "change_count": 7,
-  "items": [
-    {
-      "id": "f69302cc9bb029aa0eac",
-      "fingerprint": "51683c6fd788445d3784",
-      "source": "EU-Startups",
-      "title": "Bionic hand developer BionIT Labs raises €6.7 million to bring its technology to humanoid robots",
-      "url": "https://www.eu-startups.com/2026/12/bionic-hand-developer-bionit-labs-raises-e6-7-million-to-bring-its-technology-to-humanoid-robots/",
-      "summary": "Soleto-based BionIT Labs, a MedTech startup developing bionic hands for people with upper limb differences, has raised €6.7 million through a convertible instrument (SAFE) as part of its Series A round to expand into robotics, develop next-generation prosthetics and accelerate its international commercial expansion. All existing investors participated in the round, including CDP Venture Capital, [",
-      "published_at": "2026-12-23T11:18:16+00:00",
-      "topics": [
-        "AI & Agents",
-        "Life Sciences",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 8,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "5422f8f715d47141dd22",
-      "fingerprint": "9c98c8d9cac4fcc8ca45",
-      "source": "EU-Startups",
-      "title": "AI startup Petrichor raises €2.6 million in record-breaking Western Balkan pre-Seed round",
-      "url": "https://www.eu-startups.com/2026/12/ai-startup-petrichor-raises-e2-6-million-in-reportedly-record-breaking-western-balkan-pre-seed-round/",
-      "summary": "Belgrade-based startup Petrichor, a unified AI revenue memory startup, has raised €2.6 million to build the memory layer for revenue – in what is reportedly the largest pre-Seed round in the Western Balkans. The round was co-led by LAUNCHub Ventures and Day One Capital. “Every company knows a lot about its customers, but that knowledge […] The post AI startup Petrichor raises €2.6 million in recor",
-      "published_at": "2026-12-22T15:39:21+00:00",
-      "topics": [
-        "AI & Agents",
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 6,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    },
-    {
-      "id": "56e2ee3119742f9cdeb0",
-      "fingerprint": "0d70ead14de8bdedffda",
-      "source": "EU-Startups",
-      "title": "Catalonia backs Qilimanjaro Quantum Tech with €4.5 million as Spain builds domestic quantum capabilities",
-      "url": "https://www.eu-startups.com/2026/12/catalonia-backs-qilimanjaro-quantum-tech-with-e4-5-million-as-spain-builds-domestic-quantum-capabilities/",
-      "summary": "Barcelona-based DeepTech startup Qilimanjaro Quantum Tech, which develops full-stack quantum computing systems, is set to receive further public backing after the Government of Catalonia authorised the conversion of a €4.5 million participatory loan into equity through its industrial investment arm, Avançsa. The operation follows the company’s €19.6 million Series A first close in October 2026, […",
-      "published_at": "2026-12-23T13:48:05+00:00",
-      "topics": [
-        "Early-stage funding"
-      ],
-      "event": "funding",
-      "priority": 4,
-      "next_action": "Check the primary funding announcement: amount, investors and stage.",
-      "claim_status": "reported_by_source",
-      "change_type": "new_article"
-    }
-  ],
+  "change_count": 0,
+  "items": [],
   "warnings": [],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
+  "next_best_action": "No new relevant articles. Nothing urgent to do.",
   "autonomous_external_actions": false
 }
