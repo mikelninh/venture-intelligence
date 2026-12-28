@@ -1,13 +1,49 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-27T14:42:43+00:00",
+  "generated_at": "2026-12-28T17:59:06+00:00",
   "status": "ok",
   "first_run": false,
   "feed_count": 2,
-  "change_count": 0,
-  "items": [],
+  "change_count": 2,
+  "items": [
+    {
+      "id": "4eddf539050e4ca86604",
+      "fingerprint": "50b3cb5745f6b87e6591",
+      "source": "EU-Startups",
+      "title": "Oslo-based SomebodyMakeIt raises €570K in total funding, backed by Angry Birds’ Peter Vesterbacka",
+      "url": "https://www.eu-startups.com/2026/12/oslo-based-somebodymakeit-raises-e570k-in-total-funding-backed-by-angry-birds-peter-vesterbacka/",
+      "summary": "SomebodyMakeIt, an Oslo-based AI-powered platform that connects brands with producers and sales partners, has raised €570K (over NOK 6 million) in total funding. According to the company, the funding came from Innovation Norway and investors in Norway, Finland, and Sweden. Finnish investors include Random Ventures; Angry Birds’ founder Peter Vesterbacka; Kustaa Valtonen; Parepak Finland Oy, […] Th",
+      "published_at": "2026-12-28T07:35:54+00:00",
+      "topics": [
+        "AI & Agents",
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 6,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    },
+    {
+      "id": "4f39e10a9b907c215cef",
+      "fingerprint": "63669ccb442db81c350c",
+      "source": "EU-Startups",
+      "title": "Malmö-based Crowdster raises €1.68 million to take its real estate crowdlending platform across Europe",
+      "url": "https://www.eu-startups.com/2026/12/malmo-based-crowdster-raises-e1-68-million-to-take-its-real-estate-crowdlending-platform-across-europe/",
+      "summary": "Crowdster.eu, a Malmö-based crowdlending platform that finances real estate developments, has raised €1.68 million (SEK 19 million) in pre-Seed funding. In a statement, the company did not name the investors but confirmed that Danish entrepreneur Thomas Rolin spent two years securing the capital. The company is already raising a Seed round. “There were days when […] The post Malmö-based Crowdster ",
+      "published_at": "2026-12-28T08:35:05+00:00",
+      "topics": [
+        "Early-stage funding"
+      ],
+      "event": "funding",
+      "priority": 4,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
+      "claim_status": "reported_by_source",
+      "change_type": "new_article"
+    }
+  ],
   "warnings": [],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
-  "next_best_action": "No new relevant articles. Nothing urgent to do.",
+  "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
   "autonomous_external_actions": false
 }
