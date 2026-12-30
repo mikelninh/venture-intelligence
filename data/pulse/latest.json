@@ -1,19 +1,19 @@
 {
   "schema_version": 1,
-  "generated_at": "2026-12-29T15:53:25+00:00",
-  "status": "ok",
+  "generated_at": "2026-12-30T15:23:04+00:00",
+  "status": "partial",
   "first_run": false,
-  "feed_count": 2,
-  "change_count": 3,
+  "feed_count": 1,
+  "change_count": 5,
   "items": [
     {
-      "id": "b58779197e3e00b4b907",
-      "fingerprint": "3cdf218c98ece5f2b67c",
+      "id": "ba2c745a623e94465177",
+      "fingerprint": "93e01904502b26a19111",
       "source": "EU-Startups",
-      "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
-      "url": "https://www.eu-startups.com/2026/12/milans-motork-announces-e4-625-million-share-issue-meets-key-condition-for-e10-million-first-tranche-of-eib-financing/",
-      "summary": "MotorK, a Milan-headquartered company helping car dealerships manage sales, marketing, and customer relationships through AI-enabled software, has announced a €4.625 million reserved capital increase, meeting a key criterion for securing financing from the European Investment Bank (EIB). The raise will see 4,625,000 new ordinary shares issued at €1 each. The reserved capital increase comes just […",
-      "published_at": "2026-12-29T11:43:05+00:00",
+      "title": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+      "url": "https://www.eu-startups.com/2026/12/german-pump-maker-ksb-takes-full-control-of-hamburg-ai-startup-ai-omatic-to-advance-its-digital-monitoring-capabilities/",
+      "summary": "KSB, the Frankenthal-based pump and valve manufacturer, has acquired full ownership of ai-omatic solutions, a Hamburg-based AI startup working on predictive maintenance. The deal makes KSB the sole owner, following KSB’s initial investment in early 2024. According to the company, it raised its stake to 47% in April 2026 before buying the business outright. “We […] The post German pump maker KSB ta",
+      "published_at": "2026-12-30T08:13:59+00:00",
       "topics": [
         "AI & Agents",
         "Early-stage funding"
@@ -25,15 +25,15 @@
       "change_type": "new_article"
     },
     {
-      "id": "b045e71bbfa6bbced23d",
-      "fingerprint": "d73a2b9af4eb7a98c4bf",
+      "id": "7db93610ac7fd5eb9ceb",
+      "fingerprint": "68d3e1577fe335967725",
       "source": "EU-Startups",
-      "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
-      "url": "https://www.eu-startups.com/2026/12/uk-subsea-defencetech-firm-ray-systems-secures-e299-4k-via-a-safe-towards-its-e2-4-million-funding-target/",
-      "summary": "Ray Systems, a UK-based DefenceTech company developing uncrewed underwater vehicles for maritime defence, has secured €299.4k (£250k) from AIM-quoted investment firm SEED Innovations as part of a funding round targeting €2.4 million (£2 million). SEED invested through a Simple Agreement for Future Equity (SAFE). Venture capital firms Twelve Below and blisce led the SAFE. In […] The post UK subsea ",
-      "published_at": "2026-12-29T07:46:58+00:00",
+      "title": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
+      "url": "https://www.eu-startups.com/2026/12/uk-based-system-c-brings-in-carlyle-as-investor-with-cvc-keeping-majority-stake/",
+      "summary": "System C, a UK-based provider of health and social care software, has added global investment firm Carlyle as an investor. According to a company statement, Carlyle will provide both debt and equity to support System C’s growth strategy, while CVC Funds, which has backed the company for the past six years, will remain the majority […] The post UK-based System C brings in Carlyle as investor, with ",
+      "published_at": "2026-12-30T07:28:52+00:00",
       "topics": [
-        "AI & Agents",
+        "Life Sciences",
         "Early-stage funding"
       ],
       "event": "funding",
@@ -43,24 +43,26 @@
       "change_type": "new_article"
     },
     {
-      "id": "76b92c4b764c8cda06eb",
-      "fingerprint": "b48a3dd9dd9bba1acb59",
+      "id": "5d1511443b716d895e3f",
+      "fingerprint": "3a27e664098c84623594",
       "source": "EU-Startups",
-      "title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
-      "url": "https://www.eu-startups.com/2026/12/indra-groups-indramind-to-acquire-madrid-based-graphexts-tech-assets-to-expand-its-agentic-ai-capabilities/",
-      "summary": "IndraMind, Indra Group’s sovereign AI business, has agreed to acquire the technological assets of Graphext, a Madrid-based developer of AI-powered data analysis and visualisation tools. This is an asset deal rather than a purchase of the whole company, and the companies have not disclosed the financial terms or completion date. According to the announcement, four […] The post Indra Group’s IndraMi",
-      "published_at": "2026-12-29T13:22:38+00:00",
+      "title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+      "url": "https://www.eu-startups.com/2026/12/italys-space-factory-raises-e2-4-million-to-develop-its-satellite-programme/",
+      "summary": "Naples-based SpaceTech company Space Factory, which specialises in atmospheric reentry technologies and preclinical experimentation in microgravity, has completed the first close of a €2.4 million capital increase to support its upcoming orbital missions and industrial expansion. Existing shareholder Graded Holding invested an additional €2.2 million, while EPM joined as a new investor with a €200",
+      "published_at": "2026-12-30T11:31:24+00:00",
       "topics": [
-        "AI & Agents"
+        "Early-stage funding"
       ],
-      "event": "other",
-      "priority": 2,
-      "next_action": "Open the original source and decide whether further investigation is useful.",
+      "event": "funding",
+      "priority": 4,
+      "next_action": "Check the primary funding announcement: amount, investors and stage.",
       "claim_status": "reported_by_source",
       "change_type": "new_article"
     }
   ],
-  "warnings": [],
+  "warnings": [
+    "HTGF News: fetch failed"
+  ],
   "source_note": "Articles report publisher claims, not independently verified business facts. Changes in a feed are not confirmed events.",
   "next_best_action": "Check the primary funding announcement: amount, investors and stage.",
   "autonomous_external_actions": false

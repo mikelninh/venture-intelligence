@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized": true,
-  "updated_at": "2026-12-29T15:53:25+00:00",
+  "updated_at": "2026-12-30T15:23:04+00:00",
   "seen": {
     "180b4fa8b8872d118ff8": {
       "fingerprint": "e389545a03e452069d09",
@@ -1615,31 +1615,67 @@
       "fingerprint": "b48a3dd9dd9bba1acb59",
       "source": "EU-Startups",
       "title": "Indra Group’s IndraMind to acquire Madrid-based Graphext’s tech assets to expand its agentic AI capabilities",
-      "observed_at": "2026-12-29T15:53:25+00:00"
+      "observed_at": "2026-12-30T15:23:04+00:00"
     },
     "b58779197e3e00b4b907": {
       "fingerprint": "3cdf218c98ece5f2b67c",
       "source": "EU-Startups",
       "title": "Milan’s MotorK announces €4.625 million share issue, meets key condition for €10 million first tranche of EIB financing",
-      "observed_at": "2026-12-29T15:53:25+00:00"
+      "observed_at": "2026-12-30T15:23:04+00:00"
     },
     "5f922dd6525c5878e81e": {
       "fingerprint": "9f88cfd74bc256ea8c15",
       "source": "EU-Startups",
       "title": "Can Europe’s cloud startups win public contracts in 2027?",
-      "observed_at": "2026-12-29T15:53:25+00:00"
+      "observed_at": "2026-12-30T15:23:04+00:00"
     },
     "69c80b97e77907aab077": {
       "fingerprint": "7baedd474129bca40fbc",
       "source": "EU-Startups",
       "title": "Consortium led by founder Milan Daniels and Omoda Brands co-CEO to take majority stake in Amsterdam’s Otrium",
-      "observed_at": "2026-12-29T15:53:25+00:00"
+      "observed_at": "2026-12-30T15:23:04+00:00"
     },
     "b045e71bbfa6bbced23d": {
       "fingerprint": "d73a2b9af4eb7a98c4bf",
       "source": "EU-Startups",
       "title": "UK subsea DefenceTech firm Ray Systems secures €299.4k via a SAFE towards its €2.4 million funding target",
       "observed_at": "2026-12-29T15:53:25+00:00"
+    },
+    "bf25f850c0fbd35ee4cb": {
+      "fingerprint": "cd8c938261c1c579a75c",
+      "source": "EU-Startups",
+      "title": "“I could not ship something that I would not be willing myself to stand behind,” says Gui Wainwright, co-founder and CEO of Occam Industries",
+      "observed_at": "2026-12-30T15:23:04+00:00"
+    },
+    "c4fb78226bcd3784cdbf": {
+      "fingerprint": "419bec62d6f905d9c98c",
+      "source": "EU-Startups",
+      "title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
+      "observed_at": "2026-12-30T15:23:04+00:00"
+    },
+    "5d1511443b716d895e3f": {
+      "fingerprint": "3a27e664098c84623594",
+      "source": "EU-Startups",
+      "title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
+      "observed_at": "2026-12-30T15:23:04+00:00"
+    },
+    "e7e92d7dc32500e7023f": {
+      "fingerprint": "10c1cc5222597b8c46a7",
+      "source": "EU-Startups",
+      "title": "Prague-based Orbit Capital reaches final close for Growth Debt Fund II at its hard cap of €120 million",
+      "observed_at": "2026-12-30T15:23:04+00:00"
+    },
+    "ba2c745a623e94465177": {
+      "fingerprint": "93e01904502b26a19111",
+      "source": "EU-Startups",
+      "title": "German pump maker KSB takes full ownership of Hamburg-based AI startup ai-omatic",
+      "observed_at": "2026-12-30T15:23:04+00:00"
+    },
+    "7db93610ac7fd5eb9ceb": {
+      "fingerprint": "68d3e1577fe335967725",
+      "source": "EU-Startups",
+      "title": "UK-based System C brings in Carlyle as investor, with CVC keeping majority stake",
+      "observed_at": "2026-12-30T15:23:04+00:00"
     }
   },
   "sources": {
@@ -1650,7 +1686,7 @@
       "status": "ok"
     },
     "EU-Startups": {
-      "fetched_at": "2026-12-29T15:53:25+00:00",
+      "fetched_at": "2026-12-30T15:23:04+00:00",
       "feed_url": "https://www.eu-startups.com/feed/",
       "count": 10,
       "status": "ok"
