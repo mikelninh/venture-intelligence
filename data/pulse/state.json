@@ -1,7 +1,7 @@
 {
   "schema_version": 1,
   "initialized": true,
-  "updated_at": "2026-12-31T15:32:29+00:00",
+  "updated_at": "2027-01-01T15:56:28+00:00",
   "seen": {
     "180b4fa8b8872d118ff8": {
       "fingerprint": "e389545a03e452069d09",
@@ -607,7 +607,7 @@
       "fingerprint": "0f53bbb8fa8d737a3403",
       "source": "HTGF News",
       "title": "Between Lab and Factory Floor: Where Are the Opportunities in Robotics?",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "a9ce75d53ef747aad0dd": {
       "fingerprint": "9d6b6d4697f2c9b103a6",
@@ -877,7 +877,7 @@
       "fingerprint": "0db896126bcc2b66fe24",
       "source": "HTGF News",
       "title": "Biograil raises €20 Million financing round",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "b0ac5e4bf68c213deb8b": {
       "fingerprint": "494a211ec91312bfe958",
@@ -1051,19 +1051,19 @@
       "fingerprint": "4f2e9d5298c47075cb48",
       "source": "HTGF News",
       "title": "Marble Imaging raises additional €6 million led by Cherry Ventures",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "28282858e7737234fe03": {
       "fingerprint": "e70f59325cb2422abc76",
       "source": "HTGF News",
       "title": "SRTD Biotech raises a €31.5 million seed round",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "efa7e36b431fd76149e2": {
       "fingerprint": "f3e21c33340abe52abd4",
       "source": "HTGF News",
       "title": "Where venture capital can fix Europe’s grid: HTGF and Vireo publish The European Grid Deep Dive",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "8f9eb45db94a38ec64f8": {
       "fingerprint": "9145a93f039a0acdf559",
@@ -1183,13 +1183,13 @@
       "fingerprint": "954cece1e8be42155e0d",
       "source": "HTGF News",
       "title": "Exit for Berlin AI startup traide AI",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "8ebef188b53f8024f7e0": {
       "fingerprint": "2aa085b5ada9d551922f",
       "source": "HTGF News",
       "title": "Dcubed raises oversubscribed €27.2 million round",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "10ed0d045e594adf4624": {
       "fingerprint": "962c2f040952242560ee",
@@ -1405,19 +1405,19 @@
       "fingerprint": "5fc375b8869b6d664192",
       "source": "HTGF News",
       "title": "Women’s Health: The Missing Half of Medicine",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "941caca08f532173a4cb": {
       "fingerprint": "d2464e37b645217cfa0e",
       "source": "HTGF News",
       "title": "IonKraft secures €9 million Series A",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "d2dba96fdea3a6613655": {
       "fingerprint": "62099581ee586126b12e",
       "source": "HTGF News",
       "title": "QphoX Announces €25 Million Series A",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "5b1eaa70734bd1c7e526": {
       "fingerprint": "9dfce45c83d2a6fb04bd",
@@ -1645,19 +1645,19 @@
       "fingerprint": "62a006acdfd90435ee5c",
       "source": "EU-Startups",
       "title": "“I could not ship something that I would not be willing myself to stand behind,” says Ukraine defence innovator Gui Wainwright",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "c4fb78226bcd3784cdbf": {
       "fingerprint": "419bec62d6f905d9c98c",
       "source": "EU-Startups",
       "title": "Germany’s HYTING secures €1.14 million EU grant to bring flameless hydrogen heating to factories",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "5d1511443b716d895e3f": {
       "fingerprint": "3a27e664098c84623594",
       "source": "EU-Startups",
       "title": "Italy’s Space Factory raises €2.4 million to develop its satellite programme",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "e7e92d7dc32500e7023f": {
       "fingerprint": "10c1cc5222597b8c46a7",
@@ -1678,51 +1678,57 @@
       "observed_at": "2026-12-30T15:23:04+00:00"
     },
     "4ca3e9e114bdf0cba625": {
-      "fingerprint": "98e6c6a796836454f816",
+      "fingerprint": "a2780f1056179ff02379",
       "source": "EU-Startups",
-      "title": "British CleanTech scaleup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "title": "British CleanTech startup Arenko raises €3.8 million as valuation approaches €82 million, filings reveal",
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "0fda8304b8a95d8e1dd4": {
       "fingerprint": "f50ed3dacefe979dfcde",
       "source": "EU-Startups",
       "title": "Barcelona-based Vocals raises €1.3 million to bring its voice AI copilot to more maintenance technicians",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "39a0b81bd830e981bfec": {
       "fingerprint": "9201b983bc3c113f834e",
       "source": "EU-Startups",
       "title": "Belgium’s SD Worx acquires Cologne-based AI workforce analytics startup peopleIX",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "05ba3d1f6973bddde5f9": {
       "fingerprint": "109b9c54ba2176f25d47",
       "source": "EU-Startups",
       "title": "Krakow-based intoDNA raises €1 million to deliver decision-grade insights into DNA damage and repair biology",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "0ef31c838d4f2783ac95": {
       "fingerprint": "a5b4eadfb3e622480ee0",
       "source": "EU-Startups",
       "title": "French MedTech IMPLANET secures about €4.1 million for working capital and international expansion",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
     },
     "08740a109c23aaada7f1": {
       "fingerprint": "f7b0b5209c13ef7d2872",
       "source": "EU-Startups",
       "title": "Physical AI startup Rerun reportedly raises €33 million as valuation nearly triples",
-      "observed_at": "2026-12-31T15:32:29+00:00"
+      "observed_at": "2027-01-01T15:56:28+00:00"
+    },
+    "d85d968637b3bfe4b293": {
+      "fingerprint": "6a7cccb3ca46a087b671",
+      "source": "EU-Startups",
+      "title": "Weekly funding round-up! All of the European startup funding rounds we tracked this week (Dec. 21 – Dec. 31)",
+      "observed_at": "2027-01-01T15:56:28+00:00"
     }
   },
   "sources": {
     "HTGF News": {
-      "fetched_at": "2026-12-31T15:32:29+00:00",
+      "fetched_at": "2027-01-01T15:56:28+00:00",
       "feed_url": "https://www.htgf.de/en/feed/",
       "count": 10,
       "status": "ok"
     },
     "EU-Startups": {
-      "fetched_at": "2026-12-31T15:32:29+00:00",
+      "fetched_at": "2027-01-01T15:56:28+00:00",
       "feed_url": "https://www.eu-startups.com/feed/",
       "count": 10,
       "status": "ok"
